@@ -69,4 +69,5 @@ public class Calculator {
         System.out.println("Calculator closed.");
         sc.close();
     }
+
 }
